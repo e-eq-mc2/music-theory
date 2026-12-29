@@ -1,0 +1,5 @@
+/_book/
+/.quarto/
+/_site/
+*.log
+.DS_Store

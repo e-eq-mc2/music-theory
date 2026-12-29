@@ -1,0 +1,29 @@
+# スケール
+
+スケールとは一定の音程関係に従って並べた音の組み合わせである。
+
+| スケール | 隣接音の半音間隔 | 構成音の例 |
+|---|---|---|
+| メジャー | 2・2・1・2・2・2・1 | C D E F G A B C |
+| ナチュラルマイナー | 2・1・2・2・1・2・2 | A B C D E F G A |
+| ハーモニックマイナー | 2・1・2・2・1・3・1 | A B C D E F G♯ A |
+| メロディックマイナー（上行） | 2・1・2・2・2・2・1 | A B C D E F♯ G♯ A |
+
+メジャーの間隔は全・全・半・全・全・全・半。ナチュラルマイナーは全・半・全・全・半・全・全。
+
+ハーモニックマイナーは自然短音階の第7音を半音上げる。メロディックマイナー上行形ではさらに第6音も半音上げることで第6音と第7音の間の増2度を全音にする。クラシックの伝統的な下降形はナチュラルマイナー、ジャズでは上下とも上行形を用いることが多い。
+
+::: {.content-visible when-format="html"}
+## 鍵盤で確認する
+
+```{=html}
+<div class="scale-lab">
+  <label>主音 <select class="root"></select></label>
+  <label>スケール <select class="mode"><option value="major">メジャー</option><option value="minor">ナチュラルマイナー</option><option value="harmonic">ハーモニックマイナー</option><option value="melodic">メロディックマイナー（上行）</option></select></label>
+  <p class="notes" aria-live="polite"></p>
+  <div class="keyboard"></div>
+  <p>鍵盤を押すと音高を確認できます。緑色はスケール内の音、濃い緑色は主音です。</p>
+</div>
+<script src="../components/scale.js" defer></script>
+```
+:::

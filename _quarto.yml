@@ -1,0 +1,34 @@
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - components/scale.js
+book:
+  title: "作曲のための音楽理論"
+  subtitle: "音の仕組みから和声・作曲へ"
+  chapters:
+    - index.qmd
+    - chapters/01-intervals.qmd
+    - chapters/02-scales.qmd
+    - chapters/03-tonality.qmd
+    - chapters/04-chords.qmd
+    - chapters/05-diatonic.qmd
+    - chapters/06-harmony.qmd
+  downloads: [pdf]
+lang: ja
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+  pdf:
+    documentclass: scrbook
+    pdf-engine: lualatex
+    include-in-header:
+      text: |
+        \usepackage{luatexja-fontspec}
+        \setmainjfont{Noto Serif CJK JP}
+        \setsansjfont{Noto Sans CJK JP}
+    geometry: margin=25mm
+    toc: true
+    keep-tex: false
